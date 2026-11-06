@@ -107,7 +107,7 @@ class CaptureForegroundService : Service() {
     companion object {
         private const val NOTIFICATION_ID = 2
         private const val NOTIFICATION_CHANNEL_ID = "DemucsAndroidChannel"
-        private const val NOTIFICATION_CHANNEL_DESCRIPTION = "Capturing app audio from Music Demixer"
+        private const val NOTIFICATION_CHANNEL_DESCRIPTION = "Capturing app audio from Demucs Android"
         private const val NOTIFICATION_CONTENT_TITLE = "Capturing app audio"
         private const val NOTIFICATION_CONTENT_TEXT = "Your app or screen audio is being recorded"
 

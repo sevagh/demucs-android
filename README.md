@@ -1,6 +1,6 @@
 # Demucs Android
 
-Open-sourced a cutdown version of the Android app for <https://freemusicdemixer.com> after removing it from the Play Store and deprecating it.
+An archived example Android app for music source separation, provided as-is.
 
 The app uses [demucs.cpp](https://sevagh/demucs.cpp) to run the Demucs Hybrid-Transformer v4 (htdemucs) 4-source music source separation model to create an end-to-end Android app with Kotlin and C++ inference code in the native NDK.
 
